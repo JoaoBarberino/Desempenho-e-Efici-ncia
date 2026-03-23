@@ -1,0 +1,522 @@
+﻿"number";"player";"team";"apps";"min";"goals";"a";"xG";"xA";"xG90";"xA90"
+1;"Erling Haaland";"Manchester City";29;2439;22;7;23.14;4.77;0.85;0.18
+2;"Thiago";"Brentford";30;2572;19;1;21.05;3.02;0.74;0.11
+3;"Antoine Semenyo";"Bournemouth,Manchester City";29;2597;15;4;11.2;3.09;0.39;0.11
+4;"João Pedro";"Chelsea";30;2265;14;5;14.06;3.73;0.56;0.15
+5;"Viktor Gyokeres";"Arsenal";29;1927;11;0;10;2.09;0.47;0.1
+6;"Hugo Ekitike";"Liverpool";27;1828;11;4;11.93;2.49;0.59;0.12
+7;"Danny Welbeck";"Brighton";29;1744;10;0;9.32;1.3;0.48;0.07
+8;"Dominic Calvert-Lewin";"Leeds";27;2031;10;1;12.98;1.48;0.58;0.07
+9;"Harry Wilson";"Fulham";28;2242;9;6;4.68;4.75;0.19;0.19
+10;"Richarlison";"Tottenham";25;1391;9;3;6.86;2.24;0.44;0.14
+11;"Bryan Mbeumo";"Manchester United";25;2169;9;3;9.64;4.28;0.4;0.18
+12;"Bruno Guimarães";"Newcastle United";23;2022;9;4;5.77;3.15;0.26;0.14
+13;"Cole Palmer";"Chelsea";19;1377;9;1;8.35;1.71;0.55;0.11
+14;"Benjamin Sesko";"Manchester United";25;1303;9;1;10;0.53;0.69;0.04
+15;"Jarrod Bowen";"West Ham";30;2696;8;6;7.39;5.17;0.25;0.17
+16;"Raúl Jiménez";"Fulham";29;2005;8;3;10.75;1.83;0.48;0.08
+17;"Jean-Philippe Mateta";"Crystal Palace";24;1962;8;0;12.96;1.11;0.59;0.05
+18;"Morgan Gibbs-White";"Nottingham Forest";30;2585;8;2;8.4;3.09;0.29;0.11
+19;"Ollie Watkins";"Aston Villa";29;2265;8;1;11.48;1.4;0.46;0.06
+20;"Enzo Fernández";"Chelsea";29;2519;8;3;10.24;7.25;0.37;0.26
+21;"Eli Junior Kroupi";"Bournemouth";25;1148;8;0;5.14;1.62;0.4;0.13
+22;"Morgan Rogers";"Aston Villa";30;2690;8;5;4.97;5.64;0.17;0.19
+23;"Bruno Fernandes";"Manchester United";27;2362;7;16;9.85;12.87;0.38;0.49
+24;"Casemiro";"Manchester United";28;2124;7;2;5.44;2.74;0.23;0.12
+25;"Ismaila Sarr";"Crystal Palace";20;1742;7;1;8.35;1.9;0.43;0.1
+26;"Phil Foden";"Manchester City";26;1821;7;3;6.09;4.71;0.3;0.23
+27;"Matheus Cunha";"Manchester United";27;1986;7;2;5.32;2.45;0.24;0.11
+28;"Nick Woltemade";"Newcastle United";26;1645;7;2;7.66;1.25;0.42;0.07
+29;"Kevin Schade";"Brentford";27;2159;7;3;9.69;4.07;0.4;0.17
+30;"Jaidon Anthony";"Burnley";29;2062;7;1;4.16;2.82;0.18;0.12
+31;"Zian Flemming";"Burnley";21;1105;7;0;6.21;0.48;0.51;0.04
+32;"Lukas Nmecha";"Leeds";24;810;6;1;6.45;0.81;0.72;0.09
+33;"Bukayo Saka";"Arsenal";27;2010;6;3;8.22;6.4;0.37;0.29
+34;"Eberechi Eze";"Arsenal,Crystal Palace";26;1524;6;2;3.86;2.54;0.23;0.15
+35;"Kiernan Dewsbury-Hall";"Everton";23;1930;6;3;3.04;4.93;0.14;0.23
+36;"Cody Gakpo";"Liverpool";28;2067;6;3;7.74;5.63;0.34;0.24
+37;"Thierno Barry";"Everton";30;1653;6;0;7.6;0.9;0.41;0.05
+38;"Evanilson";"Bournemouth";28;2157;6;0;9.75;2.32;0.41;0.1
+39;"Callum Wilson";"West Ham";24;1006;5;1;6.27;0.52;0.56;0.05
+40;"Mohamed Salah";"Liverpool";22;1830;5;6;7.37;5.63;0.36;0.28
+41;"Emiliano Buendía";"Aston Villa";28;1471;5;2;3.34;2.35;0.2;0.14
+42;"Pedro Neto";"Chelsea";28;2167;5;4;4.78;7.05;0.2;0.29
+43;"Harvey Barnes";"Newcastle United";29;1580;5;0;6.66;2.42;0.38;0.14
+44;"Martín Zubimendi";"Arsenal";31;2637;5;1;2.83;0.87;0.1;0.03
+45;"Leandro Trossard";"Arsenal";26;1707;5;5;5.79;3.55;0.31;0.19
+46;"Anthony Gordon";"Newcastle United";24;1724;5;2;8.2;3.69;0.43;0.19
+47;"Iliman Ndiaye";"Everton";24;2085;5;3;4.57;3.81;0.2;0.16
+48;"Crysencio Summerville";"West Ham";24;1890;5;1;4.63;2.2;0.22;0.1
+49;"Dango Ouattara";"Brentford";24;1735;5;3;6.16;4.66;0.32;0.24
+50;"Dominik Szoboszlai";"Liverpool";28;2516;5;3;3.69;5.57;0.13;0.2
+51;"Brian Brobbey";"Sunderland";23;1277;5;1;3.03;1.03;0.21;0.07
+52;"Marcus Tavernier";"Bournemouth";26;2064;5;4;6.54;3.82;0.29;0.17
+53;"Tijjani Reijnders";"Manchester City";26;1500;5;2;4.47;3.07;0.27;0.18
+54;"Diego Gómez";"Brighton";27;1901;5;0;4.97;1.49;0.24;0.07
+55;"Alex Iwobi";"Fulham";24;2090;4;3;1.71;3.29;0.07;0.14
+56;"Mikel Merino";"Arsenal";21;977;4;3;4.55;2.29;0.42;0.21
+57;"Declan Rice";"Arsenal";30;2593;4;5;3.64;7.15;0.13;0.25
+58;"Wilson Isidor";"Sunderland";26;1065;4;0;4.68;0;0.4;0
+59;"Cristian Romero";"Tottenham";21;1714;4;1;1.8;1.69;0.09;0.09
+60;"Lucas Paquetá";"West Ham";18;1544;4;1;2.44;3.01;0.14;0.18
+61;"Tomas Soucek";"West Ham";27;1514;4;0;4.22;0.75;0.25;0.04
+62;"Malick Thiaw";"Newcastle United";27;2304;4;0;5.05;0.83;0.2;0.03
+63;"Florian Wirtz";"Liverpool";26;1965;4;2;5.91;4.17;0.27;0.19
+64;"Enzo Le Fée";"Sunderland";28;2320;4;4;4.36;2.46;0.17;0.1
+65;"Donyell Malen";"Aston Villa";21;600;4;1;4.74;0.37;0.71;0.06
+66;"Anton Stach";"Leeds";25;2066;4;3;2.51;5.65;0.11;0.25
+67;"Beto";"Everton";30;1100;4;0;7.21;0.61;0.59;0.05
+68;"Micky van de Ven";"Tottenham";27;2370;4;1;2.42;0.96;0.09;0.04
+69;"Ryan Gravenberch";"Liverpool";28;2444;4;3;1.29;2.1;0.05;0.08
+70;"Brenden Aaronson";"Leeds";29;1956;4;3;5.41;4.47;0.25;0.21
+71;"Jørgen Strand Larsen";"Crystal Palace,Wolverhampton Wanderers";28;1896;4;1;5.34;0.59;0.25;0.03
+72;"Nico O&#039;Reilly";"Manchester City";28;2131;4;3;4.61;2.86;0.19;0.12
+73;"Noah Okafor";"Leeds";23;1298;4;0;4.76;1.31;0.33;0.09
+74;"Virgil van Dijk";"Liverpool";30;2700;3;0;3.4;0.28;0.11;0.01
+75;"Michael Keane";"Everton";26;2045;3;0;3.35;0.1;0.15;0
+76;"Dominic Solanke";"Tottenham";11;680;3;0;2.32;0.21;0.31;0.03
+77;"Gabriel";"Arsenal";25;2167;3;4;3.2;2.65;0.13;0.11
+78;"Jacob Murphy";"Newcastle United";25;1224;3;1;2.94;4.06;0.22;0.3
+79;"Callum Hudson-Odoi";"Nottingham Forest";28;1694;3;2;2.8;3.25;0.15;0.17
+80;"Trevoh Chalobah";"Chelsea";29;2560;3;0;1.71;0.61;0.06;0.02
+81;"Samuel Chukwueze";"Fulham";16;750;3;4;1.55;2.57;0.19;0.31
+82;"Emile Smith-Rowe";"Fulham";29;1445;3;0;3.57;1.14;0.22;0.07
+83;"Lyle Foster";"Burnley";22;1237;3;1;3.41;0.85;0.25;0.06
+84;"John McGinn";"Aston Villa";23;1725;3;2;2.43;2.45;0.13;0.13
+85;"Mason Mount";"Manchester United";17;827;3;0;1.71;1.38;0.19;0.15
+86;"Mathis Cherki";"Manchester City";25;1315;3;8;2.44;7.73;0.17;0.53
+87;"Amine Adli";"Bournemouth";26;927;3;1;3.49;1.24;0.34;0.12
+88;"Mikkel Damsgaard";"Brentford";26;1599;3;4;2.03;5.24;0.11;0.29
+89;"Matthew Cash";"Aston Villa";27;2376;3;2;1.11;2.84;0.04;0.11
+90;"Tolu Arokodare";"Wolverhampton Wanderers";27;1206;3;1;5.97;1.1;0.45;0.08
+91;"Chimuanya Ugochukwu";"Burnley";29;1944;3;1;2.46;0.4;0.11;0.02
+92;"Moisés Caicedo";"Chelsea";25;2110;3;1;1.3;2.07;0.06;0.09
+93;"Mathys Tel";"Tottenham";23;817;3;0;2.09;1.14;0.23;0.13
+94;"João Palhinha";"Tottenham";26;1775;3;2;1.44;0.64;0.07;0.03
+95;"Jan Paul van Hecke";"Brighton";28;2494;3;2;2.6;0.84;0.09;0.03
+96;"Keane Lewis-Potter";"Brentford";28;1229;3;2;2.01;1.84;0.15;0.13
+97;"Yasin Ayari";"Brighton";23;1712;3;2;1.94;1;0.1;0.05
+98;"Jurriën Timber";"Arsenal";30;2475;3;5;4.03;2.59;0.15;0.09
+99;"Patrick Dorgu";"Manchester United";22;1327;3;3;2.08;2.65;0.14;0.18
+100;"Daniel Muñoz";"Crystal Palace";21;1786;3;2;2.12;3.84;0.11;0.19
+101;"Rodrigo Gomes";"Wolverhampton Wanderers";15;586;3;0;1.76;0.15;0.27;0.02
+102;"Mateus Fernandes";"West Ham";28;2327;3;3;1.05;2.46;0.04;0.1
+103;"Chemsdine Talbi";"Sunderland";22;1240;3;1;1.46;0.53;0.11;0.04
+104;"Joelinton";"Newcastle United";23;1601;2;1;1.89;1.79;0.11;0.1
+105;"Ross Barkley";"Aston Villa";13;282;2;0;0.83;0.81;0.26;0.26
+106;"Idrissa Gueye";"Everton";21;1774;2;1;1.73;1.02;0.09;0.05
+107;"Jack Grealish";"Everton";20;1645;2;6;3.08;4.56;0.17;0.25
+108;"Josh Cullen";"Burnley";18;1533;2;2;1.01;1.82;0.06;0.11
+109;"Federico Chiesa";"Liverpool";22;205;2;1;1.48;1.47;0.65;0.65
+110;"Bernardo Silva";"Manchester City";30;2277;2;4;1.9;4.62;0.08;0.18
+111;"Chris Wood";"Nottingham Forest";8;560;2;0;2.07;0.17;0.33;0.03
+112;"Alexander Isak";"Liverpool";10;519;2;1;2.77;0.85;0.48;0.15
+113;"Gabriel Jesus";"Arsenal";11;283;2;0;2.59;0.08;0.83;0.03
+114;"Ibrahim Sangare";"Nottingham Forest";22;1704;2;2;1.57;1.3;0.08;0.07
+115;"Joe Rodon";"Leeds";28;2460;2;0;1.54;0.32;0.06;0.01
+116;"Eddie Nketiah";"Crystal Palace";12;396;2;0;1.94;0.96;0.44;0.22
+117;"Ryan Sessegnon";"Fulham";23;1620;2;1;1.43;2.16;0.08;0.12
+118;"Georginio Rutter";"Brighton";24;1621;2;2;2.45;3.45;0.14;0.19
+119;"Justin Kluivert";"Bournemouth";18;909;2;0;2.2;2.29;0.22;0.23
+120;"Mathias Jensen";"Brentford";28;1565;2;1;1.31;3.73;0.08;0.21
+121;"Tyler Adams";"Bournemouth";18;1447;2;1;0.84;0.1;0.05;0.01
+122;"James Garner";"Everton";30;2697;2;5;1.9;5.2;0.06;0.17
+123;"Marc Guehi";"Crystal Palace,Manchester City";28;2520;2;2;4.22;2.56;0.15;0.09
+124;"Joshua Zirkzee";"Manchester United";18;482;2;1;3.41;1.17;0.64;0.22
+125;"Reece James";"Chelsea";27;1867;2;4;1.21;3.99;0.06;0.19
+126;"Amad Diallo Traore";"Manchester United";24;1830;2;2;4.7;4.09;0.23;0.2
+127;"Alexis Mac Allister";"Liverpool";29;2119;2;2;3.35;1.81;0.14;0.08
+128;"Hee-Chan Hwang";"Wolverhampton Wanderers";20;1175;2;1;2.44;1.05;0.19;0.08
+129;"Jacob Ramsey";"Newcastle United";20;966;2;1;1.04;0.78;0.1;0.07
+130;"Rúben Dias";"Manchester City";25;2052;2;0;0.44;0.41;0.02;0.02
+131;"Malo Gusto";"Chelsea";27;1725;2;3;1.87;2.88;0.1;0.15
+132;"Pape Sarr";"Tottenham";21;1200;2;3;1.84;1.33;0.14;0.1
+133;"Yeremi Pino";"Crystal Palace";27;1764;2;1;4.01;5.98;0.2;0.31
+134;"Elliot Anderson";"Nottingham Forest";30;2690;2;2;2.52;3.22;0.08;0.11
+135;"William Osula";"Newcastle United";16;215;2;0;0.87;0.06;0.37;0.03
+136;"Amadou Onana";"Aston Villa";21;1509;2;0;1.89;0.39;0.11;0.02
+137;"Habib Diarra";"Sunderland";13;1029;2;0;2.11;0.16;0.18;0.01
+138;"Josko Gvardiol";"Manchester City";16;1307;2;2;1.82;0.44;0.13;0.03
+139;"Archie Gray";"Tottenham";20;1313;2;2;1.44;1.56;0.1;0.11
+140;"Brennan Johnson";"Crystal Palace,Tottenham";27;1211;2;1;1.99;0.98;0.15;0.07
+141;"Kaoru Mitoma";"Brighton";19;1415;2;1;3.29;3.05;0.21;0.19
+142;"Santiago Bueno";"Wolverhampton Wanderers";22;1919;2;1;0.98;0.3;0.05;0.01
+143;"Valentín Castellanos";"West Ham";10;837;2;0;3.45;0.57;0.37;0.06
+144;"Mohammed Kudus";"Tottenham";19;1577;2;5;2.36;2.57;0.13;0.15
+145;"Alex Scott";"Bournemouth";30;2285;2;1;2.99;1.76;0.12;0.07
+146;"Ladislav Krejcí";"Wolverhampton Wanderers";24;2051;2;1;1.43;0.8;0.06;0.04
+147;"Yankuba Minteh";"Brighton";26;1766;2;4;3.11;4.39;0.16;0.22
+148;"Nicolò Savona";"Nottingham Forest";14;1036;2;0;1.24;0.59;0.11;0.05
+149;"Mateus Mané";"Wolverhampton Wanderers";20;1275;2;1;1.33;1.19;0.09;0.08
+150;"Maxim De Cuyper";"Brighton";24;1157;2;0;1.59;2.47;0.12;0.19
+151;"Dan Ballard";"Sunderland";26;2005;2;0;3.64;1.58;0.16;0.07
+152;"Eliezer Mayenda";"Sunderland";18;738;2;0;2.01;0.74;0.25;0.09
+153;"Estêvão";"Chelsea";19;753;2;2;3.76;2.77;0.45;0.33
+154;"Igor Jesus";"Nottingham Forest";29;1784;2;3;4.62;1.92;0.23;0.1
+155;"Ao Tanaka";"Leeds";20;753;2;0;1.07;0.89;0.13;0.11
+156;"Charalampos Kostoulas";"Brighton";16;264;2;1;1.87;0.68;0.64;0.23
+157;"Rayan";"Bournemouth";7;545;2;1;1.11;1.16;0.18;0.19
+158;"Granit Xhaka";"Sunderland";26;2176;1;5;0.46;3.07;0.02;0.13
+159;"Pascal Groß";"Brighton";11;915;1;1;0.74;1.53;0.07;0.15
+160;"James Milner";"Brighton";18;630;1;1;0.92;0.54;0.13;0.08
+161;"Jordan Henderson";"Brentford";28;1750;1;3;0.55;3.29;0.03;0.17
+162;"Ben Davies";"Tottenham";3;137;1;0;0.8;0.02;0.52;0.02
+163;"Bertrand Traoré";"Sunderland";12;675;1;0;0.62;0.99;0.08;0.13
+164;"Tammy Abraham";"Aston Villa";7;174;1;0;1.03;0.13;0.53;0.07
+165;"Kyle Walker-Peters";"West Ham";18;937;1;0;1.19;0.23;0.11;0.02
+166;"Harrison Reed";"Fulham";5;11;1;0;0.02;0;0.18;0
+167;"Axel Tuanzebe";"Burnley";11;939;1;0;0.56;0;0.05;0
+168;"Sasa Lukic";"Fulham";20;1239;1;2;1.97;1.46;0.14;0.11
+169;"James Tarkowski";"Everton";29;2610;1;1;2.16;1.38;0.07;0.05
+170;"Harry Maguire";"Manchester United";17;1137;1;1;0.92;0.24;0.07;0.02
+171;"Rodri";"Manchester City";18;1231;1;0;0.92;2.24;0.07;0.16
+172;"Martin Odegaard";"Arsenal";20;1057;1;5;1.1;3.97;0.09;0.34
+173;"Adam Armstrong";"Wolverhampton Wanderers";7;578;1;2;0.73;1.05;0.11;0.16
+174;"Nordi Mukiele";"Sunderland";25;2167;1;3;1.79;2.51;0.07;0.1
+175;"Randal Kolo Muani";"Tottenham";22;1242;1;1;2.05;1.28;0.15;0.09
+176;"Yoane Wissa";"Newcastle United";12;413;1;0;2.42;0.13;0.53;0.03
+177;"Boubacar Kamara";"Aston Villa";18;1434;1;3;1.05;0.73;0.07;0.05
+178;"Kenny Tete";"Fulham";22;1805;1;0;0.73;0.95;0.04;0.05
+179;"Rodrigo Bentancur";"Tottenham";20;1440;1;1;0.73;0.76;0.05;0.05
+180;"Douglas Luiz";"Aston Villa,Nottingham Forest";15;807;1;0;0.66;1.4;0.07;0.16
+181;"Enes Ünal";"Bournemouth";16;132;1;0;2.14;0;1.46;0
+182;"Ibrahima Konaté";"Liverpool";28;2433;1;0;1.84;0.7;0.07;0.03
+183;"Ethan Ampadu";"Leeds";27;2410;1;1;1.48;0.95;0.06;0.04
+184;"Konstantinos Mavropanos";"West Ham";23;1798;1;0;1.64;0.06;0.08;0
+185;"Jaka Bijol";"Leeds";17;1218;1;1;0.58;0.78;0.04;0.06
+186;"David Brooks";"Bournemouth";24;1043;1;2;5.51;3.62;0.48;0.31
+187;"Tom Cairney";"Fulham";20;533;1;0;0.62;0.22;0.11;0.04
+188;"William Saliba";"Arsenal";25;2069;1;0;1.58;0.43;0.07;0.02
+189;"Sean Longstaff";"Leeds";17;944;1;2;0.7;2.48;0.07;0.24
+190;"Marc Cucurella";"Chelsea";26;1994;1;3;1.33;3.71;0.06;0.17
+191;"Diogo Dalot";"Manchester United";28;2146;1;3;1.96;2.89;0.08;0.12
+192;"Gabriel Martinelli";"Arsenal";25;801;1;3;4.06;1.87;0.46;0.21
+193;"James Justin";"Leeds";21;1175;1;1;1.16;1.59;0.09;0.12
+194;"Jean-Ricner Bellegarde";"Wolverhampton Wanderers";22;1107;1;1;0.86;0.94;0.07;0.08
+195;"Taiwo Awoniyi";"Nottingham Forest";11;216;1;0;2.06;0.74;0.86;0.31
+196;"Matthijs de Ligt";"Manchester United";13;1170;1;0;1.32;0.43;0.1;0.03
+197;"Marshall Munetsi";"Wolverhampton Wanderers";13;863;1;1;1.84;0.38;0.19;0.04
+198;"Evann Guessand";"Aston Villa,Crystal Palace";19;894;1;2;1.85;1.24;0.19;0.12
+199;"Riccardo Calafiori";"Arsenal";22;1493;1;2;2.64;0.45;0.16;0.03
+200;"Neco Williams";"Nottingham Forest";29;2532;1;1;1.37;3.21;0.05;0.11
+201;"Tyrick Mitchell";"Crystal Palace";30;2677;1;1;1.34;2.06;0.05;0.07
+202;"Nicolás Domínguez";"Nottingham Forest";19;964;1;0;0.76;0.75;0.07;0.07
+203;"Armando Broja";"Burnley";20;796;1;1;2.52;0.52;0.28;0.06
+204;"Omar Marmoush";"Manchester City";17;573;1;3;2.86;1.47;0.45;0.23
+205;"Chris Richards";"Crystal Palace";26;2334;1;0;0.96;0.49;0.04;0.02
+206;"Jarrad Branthwaite";"Everton";7;493;1;0;0.29;0.09;0.05;0.02
+207;"Sven Botman";"Newcastle United";17;1156;1;0;1.09;0.6;0.08;0.05
+208;"Dan Ndoye";"Nottingham Forest";22;1176;1;1;1.17;1.55;0.09;0.12
+209;"Xavi Simons";"Tottenham";24;1589;1;4;1.72;4.25;0.1;0.24
+210;"Joël Veltman";"Brighton";18;815;1;0;0.95;0.25;0.11;0.03
+211;"Maxence Lacroix";"Crystal Palace";28;2489;1;2;2.73;1.21;0.1;0.04
+212;"Liam Delap";"Chelsea";21;755;1;0;4.66;0.1;0.56;0.01
+213;"Jéremy Doku";"Manchester City";22;1227;1;4;2.71;5.55;0.2;0.41
+214;"Omar Alderete";"Sunderland";26;2271;1;1;1.32;0.57;0.05;0.02
+215;"Jayden Bogle";"Leeds";28;2335;1;1;1.82;1.98;0.07;0.08
+216;"Fabio Carvalho";"Brentford";6;97;1;0;0.69;0;0.64;0
+217;"Hannibal Mejbri";"Burnley";22;979;1;3;0.45;1.99;0.04;0.18
+218;"Vitaly Janelt";"Brentford";22;1237;1;4;0.75;3.59;0.05;0.26
+219;"Nathan Collins";"Brentford";27;2246;1;2;2.34;1.81;0.09;0.07
+220;"Nico González";"Manchester City";21;1385;1;0;0.5;0.75;0.03;0.05
+221;"Piero Hincapié";"Arsenal";21;1500;1;2;0.4;2.07;0.02;0.12
+222;"Loum Tchaouna";"Burnley";22;840;1;0;0.9;0.46;0.1;0.05
+223;"Hugo Bueno";"Wolverhampton Wanderers";28;1945;1;1;0.64;2.97;0.03;0.14
+224;"Lewis Hall";"Newcastle United";23;1648;1;1;0.96;1.85;0.05;0.1
+225;"Omari Hutchinson";"Nottingham Forest";23;1175;1;3;1.97;3.53;0.15;0.27
+226;"Alejandro Garnacho";"Chelsea";19;1102;1;4;3.78;4.11;0.31;0.34
+227;"Rodrigo Muniz";"Fulham";13;491;1;1;2.13;0.55;0.39;0.1
+228;"Ryan Christie";"Bournemouth";20;598;1;0;1.48;1;0.22;0.15
+229;"Soungoutou Magassa";"West Ham";19;968;1;0;0.62;0.75;0.06;0.07
+230;"Matheus Nunes";"Manchester City";27;2267;1;4;0.68;2.34;0.03;0.09
+231;"Jack Hinshelwood";"Brighton";19;1097;1;2;1.81;1;0.15;0.08
+232;"Michael Kayode";"Brentford";29;2561;1;0;0.7;2.33;0.02;0.08
+233;"Brajan Gruda";"Brighton";18;716;1;1;1.77;1.22;0.22;0.15
+234;"Noni Madueke";"Arsenal";20;925;1;1;1.76;2.58;0.17;0.25
+235;"João Gomes";"Wolverhampton Wanderers";29;2309;1;1;1.12;1.33;0.04;0.05
+236;"Lewis Miley";"Newcastle United";19;1110;1;3;1.38;1.71;0.11;0.14
+237;"Milos Kerkez";"Liverpool";27;1976;1;1;0.95;1.75;0.04;0.08
+238;"Simon Adingra";"Sunderland";14;665;1;0;0.34;0.73;0.05;0.1
+239;"Calvin Bassey";"Fulham";22;1803;1;0;1.13;0.24;0.06;0.01
+240;"Yehor Yarmolyuk";"Brentford";30;2058;1;2;1.35;1.24;0.06;0.05
+241;"Lorenzo Lucca";"Nottingham Forest";3;117;1;0;1.13;0.04;0.87;0.03
+242;"Murillo";"Nottingham Forest";22;1911;1;0;0.48;0.3;0.02;0.01
+243;"Alejandro Jiménez";"Bournemouth";26;1920;1;0;1.12;1.62;0.05;0.08
+244;"Josh Acheampong";"Chelsea";12;574;1;0;0.65;0.14;0.1;0.02
+245;"Lucas Bergvall";"Tottenham";17;811;1;2;1.07;0.26;0.12;0.03
+246;"André";"Wolverhampton Wanderers";28;2133;1;0;0.43;1.05;0.02;0.04
+247;"Justin Devenny";"Crystal Palace";18;574;1;0;2.25;0.33;0.35;0.05
+248;"Matt O&#039;Riley";"Brighton";4;184;1;0;1.14;0.15;0.56;0.07
+249;"Tom Edozie";"Wolverhampton Wanderers";1;1;1;0;0.08;0;7.45;0
+250;"Rio Ngumoha";"Liverpool";12;161;1;0;0.75;1.29;0.42;0.72
+251;"Oliver Sonne";"Burnley";7;149;1;0;0.38;0.03;0.23;0.02
+252;"Josh Laurent";"Burnley";27;1457;1;0;0.52;0.64;0.03;0.04
+253;"Marcus Edwards";"Burnley";18;893;1;3;2.2;2.21;0.22;0.22
+254;"Jhon Arias";"Wolverhampton Wanderers";23;1140;1;0;3.29;0.9;0.26;0.07
+255;"Max Dowman";"Arsenal";3;35;1;0;0.54;0.05;1.4;0.12
+256;"Stefanos Tzimas";"Brighton";9;111;1;1;0.63;0.38;0.51;0.31
+257;"Kevin";"Fulham";23;876;1;1;1.23;1.21;0.13;0.12
+258;"Fabian Schär";"Newcastle United";16;1096;0;0;0.96;0.16;0.08;0.01
+259;"Bernd Leno";"Fulham";30;2700;0;0;0;0;0;0
+260;"Nathan Aké";"Manchester City";14;478;0;0;0.2;0.69;0.04;0.13
+261;"Seamus Coleman";"Everton";3;11;0;0;0;0;0;0
+262;"John Stones";"Manchester City";7;356;0;0;0;0.06;0;0.02
+263;"Nathaniel Clyne";"Crystal Palace";8;515;0;1;0.27;0.67;0.05;0.12
+264;"Kyle Walker";"Burnley";28;2467;0;2;0.08;1.3;0;0.05
+265;"Kieran Trippier";"Newcastle United";17;1408;0;1;0.1;1.67;0.01;0.11
+266;"Ola Aina";"Nottingham Forest";14;1235;0;0;0.36;0.28;0.03;0.02
+267;"Jordan Pickford";"Everton";30;2700;0;0;0;0;0;0
+268;"Jamaal Lascelles";"Newcastle United";2;8;0;0;0.08;0;0.88;0
+269;"Karl Darlow";"Leeds";14;1260;0;0;0;0;0;0
+270;"Adam Smith";"Bournemouth";17;792;0;1;0;0.48;0;0.06
+271;"James Ward-Prowse";"Burnley,West Ham";10;649;0;1;0.11;2.47;0.02;0.34
+272;"Adama Traoré";"Fulham,West Ham";21;261;0;0;0.4;0.41;0.14;0.14
+273;"Sam Byram";"Leeds";1;4;0;0;0;0;0;0
+274;"Patrick Roberts";"Sunderland";1;23;0;0;0.07;0;0.27;0
+275;"Sam Johnstone";"Wolverhampton Wanderers";12;1080;0;0;0;0;0;0
+276;"Joseph Gomez";"Liverpool";16;475;0;2;0.14;1.25;0.03;0.24
+277;"Luke Shaw";"Manchester United";30;2569;0;1;0.36;1.29;0.01;0.05
+278;"Tyrone Mings";"Aston Villa";13;954;0;0;0.94;0.71;0.09;0.07
+279;"Gianluigi Donnarumma";"Manchester City";27;2430;0;0;0;0;0;0
+280;"Alisson";"Liverpool";25;2250;0;0;0;0;0;0
+281;"Emil Krafth";"Newcastle United";1;51;0;0;0;0;0;0
+282;"Andrew Robertson";"Liverpool";18;734;0;0;0.36;1.21;0.04;0.15
+283;"Arthur Masuaku";"Sunderland";3;132;0;0;0.08;0.06;0.05;0.04
+284;"Lewis Cook";"Bournemouth";15;839;0;1;0.06;0.35;0.01;0.04
+285;"Lucas Digne";"Aston Villa";25;1475;0;4;0.59;1.95;0.04;0.12
+286;"Jefferson Lerma";"Crystal Palace";24;1222;0;2;1.37;1.29;0.1;0.1
+287;"Mateo Kovacic";"Manchester City";1;2;0;0;0;0;0;0
+288;"Alphonse Areola";"West Ham";20;1800;0;1;0;0.02;0;0
+289;"Oleksandr Zinchenko";"Nottingham Forest";5;347;0;0;0.08;0.45;0.02;0.12
+290;"Issa Diop";"Fulham";10;593;0;0;0.05;0;0.01;0
+291;"Olivier Boscagli";"Brighton";8;441;0;1;0.02;0.06;0;0.01
+292;"Odsonne Edouard";"Crystal Palace";1;1;0;0;0;0;0;0
+293;"Emiliano Martinez";"Aston Villa";26;2297;0;0;0;0.06;0;0
+294;"Ashley Barnes";"Burnley";5;15;0;0;0.12;0;0.69;0
+295;"Kai Havertz";"Arsenal";6;267;0;1;0.37;0.2;0.13;0.07
+296;"Leon Bailey";"Aston Villa";8;306;0;1;0.32;0.46;0.09;0.14
+297;"Kevin Danso";"Tottenham";16;843;0;0;0.16;0;0.02;0
+298;"Jacob Bruun Larsen";"Burnley";23;965;0;1;1.39;1.28;0.13;0.12
+299;"Angus Gunn";"Nottingham Forest";1;38;0;0;0;0;0;0
+300;"Nick Pope";"Newcastle United";22;1972;0;0;0.13;0;0.01;0
+301;"Aaron Wan-Bissaka";"West Ham";21;1829;0;2;0;1.07;0;0.05
+302;"Tosin Adarabioyo";"Chelsea";14;721;0;0;0.07;0.42;0.01;0.05
+303;"Daniel James";"Leeds";14;389;0;0;0.61;0.45;0.14;0.1
+304;"Angel Gomes";"Wolverhampton Wanderers";7;291;0;0;0.09;0.14;0.03;0.04
+305;"Aaron Ramsdale";"Newcastle United";9;728;0;0;0;0.07;0;0.01
+306;"Yves Bissouma";"Tottenham";8;468;0;0;0.21;0;0.04;0
+307;"Walter Benítez";"Crystal Palace";1;90;0;0;0;0;0;0
+308;"Youri Tielemans";"Aston Villa";17;1302;0;4;1.61;2.65;0.11;0.18
+309;"Lewis Dunk";"Brighton";28;2470;0;0;0.91;0.53;0.03;0.02
+310;"Solly March";"Brighton";1;2;0;0;0;0;0;0
+311;"Victor Lindelöf";"Aston Villa";12;556;0;1;0.02;0.6;0;0.1
+312;"Niclas Füllkrug";"West Ham";8;416;0;0;0.98;0.45;0.21;0.1
+313;"Will Hughes";"Crystal Palace";27;1287;0;0;1.28;1.77;0.09;0.12
+314;"Daichi Kamada";"Crystal Palace";20;1502;0;0;1.27;1.58;0.08;0.09
+315;"Timothy Castagne";"Fulham";22;1129;0;0;0.83;0.42;0.07;0.03
+316;"Nikola Milenkovic";"Nottingham Forest";30;2700;0;0;0.48;0.12;0.02;0
+317;"Pau Torres";"Aston Villa";16;1305;0;0;0.67;0.01;0.05;0
+318;"Joachim Andersen";"Fulham";27;2381;0;1;1.46;0.51;0.06;0.02
+319;"Jadon Sancho";"Aston Villa";18;680;0;1;0.73;1.68;0.1;0.22
+320;"Reiss Nelson";"Brentford";7;49;0;0;0.88;0;1.62;0
+321;"Martin Dubravka";"Burnley";30;2700;0;0;0;0;0;0
+322;"Joe Willock";"Newcastle United";19;671;0;1;0.95;1.19;0.13;0.16
+323;"Curtis Jones";"Liverpool";26;1239;0;1;1.65;2.29;0.12;0.17
+324;"Rayan Ait Nouri";"Manchester City";13;789;0;2;0.32;1.45;0.04;0.17
+325;"Dwight McNeil";"Everton";17;876;0;1;1.19;1.07;0.12;0.11
+326;"Jean-Clair Todibo";"West Ham";20;1711;0;1;0.66;0.38;0.03;0.02
+327;"Matt Doherty";"Wolverhampton Wanderers";10;732;0;0;0.08;0.17;0.01;0.02
+328;"Axel Disasi";"West Ham";6;540;0;0;0.68;0.02;0.11;0
+329;"Matz Sels";"Nottingham Forest";23;1952;0;0;0;0;0;0
+330;"Pedro Porro";"Tottenham";26;2095;0;2;0.63;2.81;0.03;0.12
+331;"Naif Aguerd";"West Ham";2;180;0;0;0.09;0;0.04;0
+332;"Hamed Junior Traore";"Bournemouth";1;13;0;1;0;0.1;0;0.66
+333;"Borna Sosa";"Crystal Palace";5;47;0;0;0;0.06;0;0.11
+334;"Christian Nørgaard";"Arsenal";6;44;0;0;0.05;0;0.1;0
+335;"Benoit Badiashile Mukinayi";"Chelsea";8;478;0;0;0;0;0;0
+336;"Bafode Diakite";"Bournemouth";18;1276;0;0;0.01;0.08;0;0.01
+337;"Ben White";"Arsenal";7;406;0;1;0.27;1.15;0.06;0.25
+338;"Max Kilman";"West Ham";21;1552;0;0;1.17;0.21;0.07;0.01
+339;"Dan Burn";"Newcastle United";22;1730;0;2;0.14;0.36;0.01;0.02
+340;"Reinildo";"Sunderland";17;1431;0;1;0.17;0.25;0.01;0.02
+341;"Harvey Elliott";"Aston Villa,Liverpool";5;110;0;0;0.29;0.09;0.24;0.08
+342;"Wesley Fofana";"Chelsea";18;1195;0;1;0.33;0.6;0.02;0.05
+343;"Dean Henderson";"Crystal Palace";29;2610;0;0;0;0.02;0;0
+344;"Ezri Konsa Ngoyo";"Aston Villa";29;2586;0;0;0.84;0.57;0.03;0.02
+345;"Sebastiaan Bornauw";"Leeds";9;316;0;0;0;0;0;0
+346;"Caoimhin Kelleher";"Brentford";29;2610;0;0;0;0.11;0;0
+347;"Igor Julio";"West Ham";4;94;0;0;0;0.02;0;0.02
+348;"Sandro Tonali";"Newcastle United";29;2082;0;2;1.25;2.81;0.05;0.12
+349;"Ilia Gruev";"Leeds";21;1287;0;3;0.69;1.49;0.05;0.1
+350;"Arnaud Kalimuendo Muinga";"Nottingham Forest";9;75;0;0;0.25;0.01;0.3;0.01
+351;"Guido Rodríguez";"West Ham";6;159;0;0;0.02;0;0.01;0
+352;"Sander Berge";"Fulham";30;2525;0;1;0.98;1.55;0.03;0.06
+353;"Ki-Jana Hoever";"Wolverhampton Wanderers";8;437;0;0;0.01;0.34;0;0.07
+354;"Luca Netz";"Nottingham Forest";2;45;0;0;0;0;0;0
+355;"Jorge Cuenca";"Fulham";14;948;0;0;0.05;0.52;0;0.05
+356;"Dennis Cirkin";"Sunderland";7;298;0;0;0.07;0;0.02;0
+357;"Adrien Truffert";"Bournemouth";30;2671;0;2;0.39;3.35;0.01;0.11
+358;"Pascal Struijk";"Leeds";27;2344;0;1;2.54;0.75;0.1;0.03
+359;"Jack Harrison";"Leeds";11;232;0;0;0.43;0.34;0.17;0.13
+360;"Stefan Ortega Moreno";"Nottingham Forest";3;270;0;0;0;0;0;0
+361;"Wataru Endo";"Liverpool";8;162;0;1;0.06;0.14;0.03;0.08
+362;"Sasa Kalajdzic";"Wolverhampton Wanderers";1;11;0;0;0;0;0;0
+363;"Iyenoma Destiny Udogie";"Tottenham";13;792;0;1;0.17;0.7;0.02;0.08
+364;"Guglielmo Vicario";"Tottenham";30;2700;0;0;0;0.07;0;0
+365;"Dilane Bakwa";"Nottingham Forest";10;332;0;1;0.68;0.7;0.19;0.19
+366;"Antonee Robinson";"Fulham";14;974;0;0;0.13;0.86;0.01;0.08
+367;"Aaron Hickey";"Brentford";18;577;0;0;0.53;0.6;0.08;0.09
+368;"Florentino Luís";"Burnley";24;1684;0;2;0.94;0.45;0.05;0.02
+369;"Conor Gallagher";"Tottenham";8;609;0;1;0.98;0.39;0.14;0.06
+370;"James Trafford";"Manchester City";3;270;0;0;0;0;0;0
+371;"Robert Sánchez";"Chelsea";28;2434;0;1;0;0.88;0;0.03
+372;"Radu Dragusin";"Tottenham";8;511;0;0;0.21;0;0.04;0
+373;"Filip Jorgensen";"Chelsea";3;265;0;0;0;0;0;0
+374;"Jeremie Frimpong";"Liverpool";14;675;0;1;0.41;2.15;0.05;0.29
+375;"Dane Scarlett";"Tottenham";2;4;0;0;0;0;0;0
+376;"Maxime Estève";"Burnley";27;2322;0;0;0.41;0.7;0.02;0.03
+377;"Valentino Livramento";"Newcastle United";14;1134;0;1;0.13;0.62;0.01;0.05
+378;"Anthony Elanga";"Newcastle United";26;1135;0;1;1.2;1.75;0.1;0.14
+379;"Tim Iroegbunam";"Everton";22;1115;0;2;0.31;1.82;0.03;0.15
+380;"Marco Bizot";"Aston Villa";5;403;0;0;0;0;0;0
+381;"David Raya";"Arsenal";31;2790;0;0;0;0.15;0;0
+382;"Kristoffer Ajer";"Brentford";24;1626;0;1;1.05;0.9;0.06;0.05
+383;"Ethan Pinnock";"Brentford";3;240;0;0;0;0;0;0
+384;"Rico Henry";"Brentford";25;1315;0;1;0.15;0.32;0.01;0.02
+385;"Frank Onyeka";"Brentford";6;68;0;1;0;0.37;0;0.49
+386;"Giorgi Mamardashvili";"Liverpool";5;450;0;0;0;0;0;0
+387;"José Sá";"Wolverhampton Wanderers";19;1710;0;0;0;0.08;0;0
+388;"Gabriel Gudmundsson";"Leeds";29;2387;0;0;0.88;2.44;0.03;0.09
+389;"Yerson Mosquera";"Wolverhampton Wanderers";22;1722;0;0;2.09;1.15;0.11;0.06
+390;"Romeo Lavia";"Chelsea";7;138;0;0;0;0;0;0
+391;"Cristhian Mosquera";"Arsenal";14;665;0;0;0;0.16;0;0.02
+392;"Lamare Bogarde";"Aston Villa";24;763;0;0;0;0.04;0;0
+393;"Conor Bradley";"Liverpool";15;962;0;1;0.22;1.19;0.02;0.11
+394;"James McAtee";"Nottingham Forest";9;154;0;0;0.01;0.29;0.01;0.17
+395;"Diego Coppola";"Brighton";5;192;0;0;0;0;0;0
+396;"Myles Peart-Harris";"Brentford";1;1;0;0;0;0;0;0
+397;"Vitalii Mykolenko";"Everton";25;2243;0;1;0.28;0.8;0.01;0.03
+398;"Nathan Patterson";"Everton";6;240;0;0;0.17;0;0.06;0
+399;"Toti";"Wolverhampton Wanderers";14;1063;0;0;0.47;0.11;0.04;0.01
+400;"Carlos Baleba";"Brighton";24;1310;0;0;0.39;0.09;0.03;0.01
+401;"Jamie Bynoe-Gittens";"Chelsea";16;455;0;2;0.89;0.98;0.18;0.19
+402;"Leny Yoro";"Manchester United";27;1527;0;0;1.02;0.1;0.06;0.01
+403;"Tyler Dibling";"Everton";14;337;0;0;0.14;0.21;0.04;0.06
+404;"Noussair Mazraoui";"Manchester United";15;619;0;0;0.17;0.08;0.02;0.01
+405;"Sepp van den Berg";"Brentford";25;2214;0;1;3.09;1.54;0.13;0.06
+406;"James Hill";"Bournemouth";21;1380;0;3;0.76;1.1;0.05;0.07
+407;"Joe Worrall";"Burnley";11;478;0;0;0.04;0;0.01;0
+408;"Djed Spence";"Tottenham";23;1785;0;0;1.08;1.86;0.05;0.09
+409;"Lisandro Martínez";"Manchester United";14;889;0;0;0.05;0.44;0.01;0.04
+410;"Tyrell Malacia";"Manchester United";2;2;0;0;0;0;0;0
+411;"Wilson Odobert";"Tottenham";24;946;0;2;2.46;1.95;0.23;0.19
+412;"Rico Lewis";"Manchester City";10;299;0;1;0.07;1.49;0.02;0.45
+413;"Emmanuel Agbadou";"Wolverhampton Wanderers";14;1093;0;0;0.45;0.17;0.04;0.01
+414;"Marcos Senesi";"Bournemouth";29;2578;0;4;1.76;3.38;0.06;0.12
+415;"Ryan Yates";"Nottingham Forest";15;348;0;1;0.38;0.13;0.1;0.03
+416;"Kaden Rodney";"Crystal Palace";1;1;0;0;0;0;0;0
+417;"Ethan Nwaneri";"Arsenal";6;154;0;0;0.33;0.05;0.19;0.03
+418;"Wilfried Gnonto";"Leeds";16;361;0;1;0.32;0.69;0.08;0.17
+419;"Chadi Riad";"Crystal Palace";6;314;0;1;0.14;0.43;0.04;0.12
+420;"Kobbie Mainoo";"Manchester United";21;993;0;2;0.18;0.58;0.02;0.05
+421;"Ben Doak";"Bournemouth";4;40;0;1;0.09;0.46;0.19;1.03
+422;"Bashir Humphreys";"Burnley";14;1152;0;0;0.44;0.68;0.03;0.05
+423;"Mamadou Sarr";"Chelsea";2;91;0;0;0.57;0;0.56;0
+424;"Carlos Alcaraz";"Everton";16;675;0;1;0.93;1.21;0.12;0.16
+425;"Merlin Röhl";"Everton";11;321;0;0;0.38;0.26;0.11;0.07
+426;"Facundo Buonanotte";"Chelsea,Leeds";3;67;0;0;0.04;0.17;0.06;0.23
+427;"Romaine Mundle";"Sunderland";14;370;0;0;0.67;0.02;0.16;0
+428;"Marc Guiu";"Chelsea,Sunderland";9;233;0;1;2.45;0.76;0.95;0.29
+429;"Hjalmar Ekdal";"Burnley";15;1185;0;0;0.53;0.16;0.04;0.01
+430;"Bart Verbruggen";"Brighton";30;2700;0;0;0;0.08;0;0
+431;"Sávio";"Manchester City";17;542;0;1;2.45;0.61;0.41;0.1
+432;"Abduqodir Khusanov";"Manchester City";15;881;0;0;0.15;0.2;0.02;0.02
+433;"Manuel Ugarte";"Manchester United";20;753;0;0;0.65;0.11;0.08;0.01
+434;"Ian Maatsen";"Aston Villa";24;1247;0;0;1.03;1.86;0.07;0.13
+435;"Andrey Santos";"Chelsea";22;946;0;0;1.72;0.65;0.16;0.06
+436;"Lucas Pires";"Burnley";15;1093;0;0;0.48;1.32;0.04;0.11
+437;"Oscar Bobb";"Fulham,Manchester City";15;710;0;1;0.96;1.41;0.12;0.18
+438;"Jake O&#039;Brien";"Everton";29;2473;0;1;0.59;0.62;0.02;0.02
+439;"Djordje Petrovic";"Bournemouth";30;2700;0;0;0;0;0;0
+440;"Altay Bayindir";"Manchester United";6;540;0;0;0;0.29;0;0.05
+441;"Mike Trésor";"Burnley";4;13;0;0;0;0;0;0
+442;"Jackson Tchatchoua";"Wolverhampton Wanderers";28;1682;0;1;0.11;2.09;0.01;0.11
+443;"Alex Murphy";"Newcastle United";1;1;0;0;0;0;0;0
+444;"Treymaurice Nyoni";"Liverpool";4;8;0;0;0.48;0.05;5.39;0.56
+445;"Tawanda Chirewa";"Wolverhampton Wanderers";2;20;0;0;0;0;0;0
+446;"Myles Lewis-Skelly";"Arsenal";14;285;0;0;0.07;0.12;0.02;0.04
+447;"Oliver Scarles";"West Ham";12;664;0;0;0.24;0.97;0.03;0.13
+448;"Callum Marshall";"West Ham";2;44;0;0;0.23;0;0.47;0
+449;"Lucas Perri";"Leeds";16;1440;0;0;0;0;0;0
+450;"Adam Wharton";"Crystal Palace";27;2217;0;5;0.98;4.88;0.04;0.2
+451;"Joshua King";"Fulham";24;1078;0;1;2.77;0.47;0.23;0.04
+452;"George Earthy";"West Ham";1;7;0;0;0;0;0;0
+453;"Tyrique George";"Chelsea,Everton";9;239;0;0;0.65;0;0.24;0
+454;"Hákon Valdimarsson";"Brentford";1;90;0;0;0;0;0;0
+455;"Christantus Uche";"Crystal Palace";14;109;0;0;0.78;0;0.64;0
+456;"Harrison Armstrong";"Everton";11;496;0;0;0.44;0.12;0.08;0.02
+457;"Mats Wieffer";"Brighton";20;1498;0;3;1.61;2.87;0.1;0.17
+458;"Jota Silva";"Nottingham Forest";1;7;0;0;0;0;0;0
+459;"Andy Irving";"West Ham";7;178;0;0;0;0.2;0;0.1
+460;"Mads Hermansen";"West Ham";10;900;0;0;0;0;0;0
+461;"Luis Guilherme";"West Ham";5;118;0;0;0.04;0.05;0.03;0.04
+462;"Lutsharel Geertruida";"Sunderland";24;1299;0;0;0.69;0.76;0.05;0.05
+463;"Ferdi Kadioglu";"Brighton";29;2425;0;0;1.34;1.1;0.05;0.04
+464;"Morato";"Nottingham Forest";15;935;0;0;1.4;0.01;0.13;0
+465;"Ayden Heaven";"Manchester United";13;646;0;1;0.22;0.37;0.03;0.05
+466;"Jaydee Canvot";"Crystal Palace";13;704;0;0;0.78;0.06;0.1;0.01
+467;"Jack Fletcher";"Manchester United";3;97;0;0;0.04;0.11;0.03;0.11
+468;"Pedro Lima";"Wolverhampton Wanderers";3;3;0;0;0;0;0;0
+469;"Fernando López";"Wolverhampton Wanderers";9;211;0;1;0.22;0.51;0.09;0.22
+470;"Callum Olusesi";"Tottenham";1;12;0;0;0;0;0;0
+471;"Ben Winterburn";"Bournemouth";1;3;0;0;0;0;0;0
+472;"Ezra Mayers";"West Ham";6;96;0;0;0.11;0.12;0.1;0.11
+473;"Jonah Kusi-Asare";"Fulham";5;19;0;0;0;0.08;0;0.39
+474;"Max Alleyne";"Manchester City";2;138;0;0;0.38;0.03;0.25;0.02
+475;"Zach Abbott";"Nottingham Forest";2;117;0;0;0;0;0;0
+476;"Jamaldeen Jimoh";"Aston Villa";1;5;0;0;0;0;0;0
+477;"Romain Esse";"Crystal Palace";4;29;0;0;0;0;0;0
+478;"Andrés García";"Aston Villa";4;32;0;0;0;0;0;0
+479;"Joe Knight";"Brighton";1;1;0;0;0;0;0;0
+480;"Tyler Fredricson";"Manchester United";1;1;0;0;0;0;0;0
+481;"Julio Soler";"Bournemouth";3;27;0;0;0;0;0;0
+482;"Harry Howell";"Brighton";3;91;0;0;0;0;0;0
+483;"Robin Roefs";"Sunderland";28;2520;0;0;0;0.71;0;0.03
+484;"Trai Hume";"Sunderland";30;2499;0;1;2.02;1.26;0.07;0.05
+485;"Jenson Seelt";"Sunderland";2;135;0;0;0;0;0;0
+486;"Noah Sadiki";"Sunderland";25;2218;0;0;0.49;0.42;0.02;0.02
+487;"Chris Rigg";"Sunderland";12;479;0;0;0.35;0.41;0.07;0.08
+488;"Dan Neil";"Sunderland";3;13;0;0;0;0;0;0
+489;"El Hadji Malick Diouf";"West Ham";24;2004;0;5;0.45;2.37;0.02;0.11
+490;"Freddie Potts";"West Ham";19;1082;0;1;0.21;1.18;0.02;0.1
+491;"Quilindschy Hartman";"Burnley";16;1421;0;4;0.12;1.79;0.01;0.11
+492;"David Møller Wolfe";"Wolverhampton Wanderers";18;842;0;2;0.08;1.23;0.01;0.13
+493;"Jorrel Hato";"Chelsea";15;535;0;0;0.34;0.59;0.06;0.1
+494;"Jair";"Nottingham Forest";3;212;0;0;0.14;0;0.06;0
+495;"Antoni Milambo";"Brentford";1;50;0;0;0;0;0;0
+496;"Joël Piroe";"Leeds";13;190;0;0;0.97;0.09;0.46;0.04
+497;"Bradley Burrowes";"Aston Villa";1;12;0;0;0;0;0;0
+498;"John Victor";"Nottingham Forest";5;440;0;0;0;0;0;0
+499;"Veljko Milosavljevic";"Bournemouth";7;363;0;0;0.36;0.07;0.09;0.02
+500;"Tom Watson";"Brighton";6;44;0;0;0.02;0;0.05;0
+501;"Divine Mukasa";"Manchester City";2;21;0;0;0;0.21;0;0.91
+502;"Senne Lammens";"Manchester United";24;2160;0;0;0;0;0;0
+503;"Luke O&#039;Nien";"Sunderland";7;128;0;0;0;0;0;0
+504;"Nehemiah Oriola";"Brighton";1;1;0;0;0;0;0;0
+505;"Jun&#039;ai Byfield";"Tottenham";1;1;0;0;0;0;0;0
+506;"James Rowswell";"Tottenham";1;1;0;0;0;0;0;0
+507;"George Hemmings";"Aston Villa";2;19;0;0;0.02;0;0.09;0
+508;"Shea Lacey";"Manchester United";2;6;0;0;0.06;0;0.89;0
+509;"Romelle Donovan";"Brentford";4;23;0;0;0.1;0.03;0.41;0.13
+510;"Mohamadou Kanté";"West Ham";7;16;0;0;0.07;0.11;0.37;0.62
+511;"Joél Drakes-Thomas";"Crystal Palace";2;2;0;0;0;0;0;0
+512;"Bendito Mantato";"Manchester United";1;14;0;0;0;0.04;0;0.23
+513;"Tyler Fletcher";"Manchester United";1;1;0;0;0;0;0;0
+514;"Jaydon Banel";"Burnley";1;7;0;0;0;0;0;0
+515;"Pablo";"West Ham";6;332;0;0;0.57;0.24;0.16;0.06
+516;"Alex Tóth";"Bournemouth";4;69;0;0;0.1;0.25;0.13;0.33
+517;"Souza";"Tottenham";4;136;0;0;0.01;0.2;0.01;0.13
+518;"Nilson Angulo";"Sunderland";5;261;0;0;0.56;0.04;0.19;0.01
+519;"Melker Ellborg";"Sunderland";2;180;0;0;0;0;0;0
+520;"Alysson Edward";"Aston Villa";3;34;0;0;0.05;0;0.14;0
+521;"Djiamgone Jocelin Ta Bi";"Sunderland";1;38;0;0;0;0;0;0
